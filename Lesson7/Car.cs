@@ -1,45 +1,48 @@
 ﻿//Урок 7, задание 1
-class Car
+public class Car
 {
     public string Brand;
     public string Model;
     public int Year;
     public double Fuel;
-    public double kilometers;
+    public double Kilometers;
 
-    public Car(string Brand, string Model, int Year, double Fuel, double kilometers)
+    public Car(string brand, string model, int year, double fuel, double kilometers)
     {
-        this.Brand = Brand;
-        this.Model = Model;
-        this.Year = Year;
-        this.Fuel = Fuel;
-        this.kilometers = kilometers;
+        Brand = Brand;
+        Model = Model;
+        Year = Year;
+        Fuel = Fuel;
+        Kilometers = kilometers;
     }
+
     public void PrintInfo()
     {
-        Console.WriteLine("Автомобиль: " + Brand +" " + Model);
+        Console.WriteLine("Автомобиль: {Brand} {Model}");
         Console.WriteLine("Топливо: " + Fuel);
         Console.WriteLine("Год произвоства: " +  Year);
     }
+
     public bool Drive(double kilometers)
     {
         double ratio = kilometers / Fuel;
         if (ratio <= 10)
         {
-            
+
             return true;
-        }
-        else if (ratio >10)
-        {
-            return false;
         }
         else
         {
             return false;
         }
     }
+
     public void Refuel(double liters)
     {
+        if (liters <= 0)
+        {
+            Console.WriteLine("Ошибка, введте положительное число!");
+        }
         Fuel = Fuel + liters;
     }
 }
