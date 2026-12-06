@@ -13,27 +13,32 @@ Console.WriteLine("=======================================================");
 Console.WriteLine("Питомец создан, что вы хотите с ним сделать?");
 while (true)
 {
-    Console.WriteLine("1 - покормить, 2 - поиграть, 3 - положить спать, 4 - закрыть программу");
+    Console.WriteLine("1 - покормить, 2 - поиграть, 3 - положить спать, 4 - закрыть программу, 5 - симулировать 1 час");
     int choice = int.Parse(Console.ReadLine());
-    if (choice < 1 || choice > 4)
-    {
-        Console.WriteLine("Ошибка, введите либо 1, либо 2, либо 3, либо 4!");
-    }
+    
     switch (choice)
     {
         case 1:
             pet1.Feed();
+            pet1.PassTime();
             break;
         case 2:
             pet1.Play();
+            pet1.PassTime();
             break;
         case 3:
             pet1.Sleep();
+            pet1.PassTime();
             break;
         case 4:
             return;
+        case 5:
+            pet1.PassTime();
+            break;
+        default:
+            Console.WriteLine("Ошибка, введите число от 1 до 5!");
+            return;
     }
-    pet1.PassTime();
     Console.WriteLine("Прошёл час");
     pet1.PrintInfo();
     Console.WriteLine("=======================================================");
