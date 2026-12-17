@@ -18,7 +18,7 @@ public class Car
 
     public void PrintInfo()
     {
-        Console.WriteLine("Автомобиль: {Brand} {Model}");
+        Console.WriteLine($"Автомобиль: {Brand} {Model}");
         Console.WriteLine("Топливо: " + Fuel);
         Console.WriteLine("Год произвоства: " +  Year);
     }
