@@ -5,43 +5,43 @@ VisualStudioVersion = 18.12.12412.261
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Lessons", "Lessons", "{DA7B0F53-7A58-47BF-B17D-FAB17A419BDD}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Classwork", "Lesson2\Classwork.csproj", "{676CCB27-1790-4068-8E02-278298ED7246}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Classwork", "Lessons\Lesson02\Classwork\Classwork.csproj", "{676CCB27-1790-4068-8E02-278298ED7246}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Classwork", "Lesson3\Classwork.csproj", "{6CC0F7B4-0B9B-40CE-B49E-E34BB871A4C8}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Classwork", "Lessons\Lesson03\Classwork\Classwork.csproj", "{6CC0F7B4-0B9B-40CE-B49E-E34BB871A4C8}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Classwork", "Lesson4\Classwork.csproj", "{85647A8E-F0CB-4BC3-9D24-BCF51B714633}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Classwork", "Lessons\Lesson04\Classwork\Classwork.csproj", "{85647A8E-F0CB-4BC3-9D24-BCF51B714633}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Classwork", "Lesson5\Classwork.csproj", "{8111226D-860F-4689-B62D-7FFFD2550CA5}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Classwork", "Lessons\Lesson05\Classwork\Classwork.csproj", "{8111226D-860F-4689-B62D-7FFFD2550CA5}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Classwork", "Lesson6\Classwork.csproj", "{06F42CEA-AC9C-4C0D-9C6B-F860FD27D640}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Classwork", "Lessons\Lesson06\Classwork\Classwork.csproj", "{06F42CEA-AC9C-4C0D-9C6B-F860FD27D640}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "project2", "project1\project2.csproj", "{B2B8087D-1723-4504-A0E5-7F690D5C8460}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "project2", "projects\project2\project2.csproj", "{B2B8087D-1723-4504-A0E5-7F690D5C8460}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "projects", "projects", "{C3C95BA8-0F22-4B0A-BB79-DFEE4CA13F80}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "project1", "project2\project1.csproj", "{5BB3A920-FDDC-4401-A64B-BAACEB1A8074}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "project1", "projects\project1\project1.csproj", "{5BB3A920-FDDC-4401-A64B-BAACEB1A8074}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Classwork", "Lesson7\Classwork.csproj", "{26D79BC3-ADB4-4AEC-963E-9677041016B0}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Classwork", "Lessons\Lesson07\Classwork\Classwork.csproj", "{26D79BC3-ADB4-4AEC-963E-9677041016B0}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Homework", "Lesson7.1\Homework.csproj", "{702F12BE-AF80-45A1-9628-78CC3D719F5A}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Homework", "Lessons\Lesson07\Homework\Homework.csproj", "{702F12BE-AF80-45A1-9628-78CC3D719F5A}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Homework2", "Lesson7.2\Homework2.csproj", "{2F60C523-0D0C-41DE-B4D2-9C31A0AD27EA}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Homework2", "Lessons\Lesson07\Homework2\Homework2.csproj", "{2F60C523-0D0C-41DE-B4D2-9C31A0AD27EA}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Classwork", "Lesson8\Classwork.csproj", "{2F1A400B-9922-40EE-B54B-7F480BF1F70F}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Classwork", "Lessons\Lesson08\Classwork\Classwork.csproj", "{2F1A400B-9922-40EE-B54B-7F480BF1F70F}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Classwork", "Lesson9\Classwork.csproj", "{30D2DFED-C10F-44AE-A8FF-FA388E0CFFF6}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Classwork", "Lessons\Lesson09\Classwork\Classwork.csproj", "{30D2DFED-C10F-44AE-A8FF-FA388E0CFFF6}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Homework", "Lesson9.2\Homework.csproj", "{028FEFEE-CAA3-4E62-9FE6-2903A4F5F5B4}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Homework", "Lessons\Lesson09\Homework\Homework.csproj", "{028FEFEE-CAA3-4E62-9FE6-2903A4F5F5B4}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Classwork", "Lesson10\Classwork.csproj", "{82343F79-D2E4-4481-9332-72CFA5F0CA42}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Classwork", "Lessons\Lesson10\Classwork\Classwork.csproj", "{82343F79-D2E4-4481-9332-72CFA5F0CA42}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Classwork", "Lesson11\Classwork.csproj", "{6AFE2E40-8B60-469E-A396-A9489C9F40B1}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Classwork", "Lessons\Lesson11\Classwork\Classwork.csproj", "{6AFE2E40-8B60-469E-A396-A9489C9F40B1}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Homework", "Lesson11-homework\Homework.csproj", "{EF7A583E-36C2-46CE-954F-D70CE5BD055C}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Homework", "Lessons\Lesson11\Homework\Homework.csproj", "{EF7A583E-36C2-46CE-954F-D70CE5BD055C}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Lesson01", "Lesson01", "{4B4829FF-C374-40F7-A14A-CEF4DA9FB9FB}"
 	ProjectSection(SolutionItems) = preProject
-		Lesson1\Program.cs = Lesson1\Program.cs
+		Lesson1\Program.cs = Lessons\Lesson01\Program.cs
 	EndProjectSection
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Lesson02", "Lesson02", "{E093DB62-A58A-42E9-8A4E-28E46ECFF848}"
@@ -62,7 +62,7 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Lesson09", "Lesson09", "{5A
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Lesson10", "Lesson10", "{71E768E0-A86A-40B3-9406-1D1F81E7E429}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Homework", "Lesson10.1\Homework.csproj", "{D2408853-326D-84AE-8300-6645EA576DA7}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Homework", "Lessons\Lesson10\Homework\Homework.csproj", "{D2408853-326D-84AE-8300-6645EA576DA7}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Lesson11", "Lesson11", "{CA21DB79-5CFE-44AE-8A40-CF58815E9EFB}"
 EndProject
