@@ -5,6 +5,7 @@ class Program
 {
     public static void Main(string[] args)
     {
+        // Урок 11, задание с сайта
         // Считать входные данные
         int num1 = Convert.ToInt32(Console.ReadLine());
         int num2 = Convert.ToInt32(Console.ReadLine());
@@ -35,4 +36,6 @@ class Program
         Console.WriteLine($"String count: {stringStorage.Count}");
         Console.WriteLine($"First string: {stringStorage.Get(0)}");
     }
+
+
 }

@@ -1,4 +1,6 @@
-﻿public class History<T>
+﻿namespace Homework.Task1;
+
+public class History<T>
 {
     private List<T> _items = new List<T>();
 
