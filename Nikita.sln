@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 18
-VisualStudioVersion = 18.12.12412.261
+# Visual Studio Version 17
+VisualStudioVersion = 17.7.34031.279
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Lessons", "Lessons", "{DA7B0F53-7A58-47BF-B17D-FAB17A419BDD}"
 EndProject
@@ -23,9 +23,9 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "project1", "projects\projec
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Classwork", "Lessons\Lesson07\Classwork\Classwork.csproj", "{26D79BC3-ADB4-4AEC-963E-9677041016B0}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Homework", "Lessons\Lesson07\Homework\Homework.csproj", "{702F12BE-AF80-45A1-9628-78CC3D719F5A}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Homework", "Lessons\Lesson07\Homework\Homework.csproj", "{702F12BE-AF80-45A1-9628-78CC3D719F5A}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Homework2", "Lessons\Lesson07\Homework2\Homework2.csproj", "{2F60C523-0D0C-41DE-B4D2-9C31A0AD27EA}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Homework2", "Lessons\Lesson07\Homework2\Homework2.csproj", "{2F60C523-0D0C-41DE-B4D2-9C31A0AD27EA}"
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Classwork", "Lessons\Lesson08\Classwork\Classwork.csproj", "{2F1A400B-9922-40EE-B54B-7F480BF1F70F}"
 EndProject
@@ -33,16 +33,13 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Classwork", "Lessons\Lesson
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Homework", "Lessons\Lesson09\Homework\Homework.csproj", "{028FEFEE-CAA3-4E62-9FE6-2903A4F5F5B4}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Classwork", "Lessons\Lesson10\Classwork\Classwork.csproj", "{82343F79-D2E4-4481-9332-72CFA5F0CA42}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Classwork", "Lessons\Lesson10\Classwork\Classwork.csproj", "{82343F79-D2E4-4481-9332-72CFA5F0CA42}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Classwork", "Lessons\Lesson11\Classwork\Classwork.csproj", "{6AFE2E40-8B60-469E-A396-A9489C9F40B1}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Classwork", "Lessons\Lesson11\Classwork\Classwork.csproj", "{6AFE2E40-8B60-469E-A396-A9489C9F40B1}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Homework", "Lessons\Lesson11\Homework\Homework.csproj", "{EF7A583E-36C2-46CE-954F-D70CE5BD055C}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Homework", "Lessons\Lesson11\Homework\Homework.csproj", "{EF7A583E-36C2-46CE-954F-D70CE5BD055C}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Lesson01", "Lesson01", "{4B4829FF-C374-40F7-A14A-CEF4DA9FB9FB}"
-	ProjectSection(SolutionItems) = preProject
-		Lesson1\Program.cs = Lessons\Lesson01\Program.cs
-	EndProjectSection
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Lesson02", "Lesson02", "{E093DB62-A58A-42E9-8A4E-28E46ECFF848}"
 EndProject
@@ -62,7 +59,7 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Lesson09", "Lesson09", "{5A
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Lesson10", "Lesson10", "{71E768E0-A86A-40B3-9406-1D1F81E7E429}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Homework", "Lessons\Lesson10\Homework\Homework.csproj", "{D2408853-326D-84AE-8300-6645EA576DA7}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Homework", "Lessons\Lesson10\Homework\Homework.csproj", "{D2408853-326D-84AE-8300-6645EA576DA7}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Lesson11", "Lesson11", "{CA21DB79-5CFE-44AE-8A40-CF58815E9EFB}"
 EndProject
@@ -151,6 +148,7 @@ Global
 		{8111226D-860F-4689-B62D-7FFFD2550CA5} = {D5196F2A-784D-41A9-BC8F-45B62352A40D}
 		{06F42CEA-AC9C-4C0D-9C6B-F860FD27D640} = {1E2D9CC6-24BF-4692-86E8-841E93579D77}
 		{B2B8087D-1723-4504-A0E5-7F690D5C8460} = {C3C95BA8-0F22-4B0A-BB79-DFEE4CA13F80}
+		{C3C95BA8-0F22-4B0A-BB79-DFEE4CA13F80} = {1E2D9CC6-24BF-4692-86E8-841E93579D77}
 		{5BB3A920-FDDC-4401-A64B-BAACEB1A8074} = {C3C95BA8-0F22-4B0A-BB79-DFEE4CA13F80}
 		{26D79BC3-ADB4-4AEC-963E-9677041016B0} = {4A6C0942-C316-45C1-A96F-BBB212B21034}
 		{702F12BE-AF80-45A1-9628-78CC3D719F5A} = {4A6C0942-C316-45C1-A96F-BBB212B21034}
